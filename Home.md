@@ -1,0 +1,1 @@
+PLAST (Primitive Local Alignment Search Tool) une heuristique basée sur la version originale, "sans gap", de BLAST, pour des séquences de nucléotides.
